@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+
+@theme {
+  
+}
+
+html,
+body,
+#root {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  min-height: 100vh !important;
+  display: block !important;
+  background-color: #f8fafc; 
+  text-align: left !important;
+}
